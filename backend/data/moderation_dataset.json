@@ -1,0 +1,68 @@
+{
+  "description": "Moderation dataset extracted from Kaggle Jigsaw Toxic Comment Classification Challenge",
+  "data": [
+    { "text": "This is a great idea, we should definitely look into it.", "label": "clean" },
+    { "text": "I think this will help the community a lot.", "label": "clean" },
+    { "text": "How about we use a different approach for the database?", "label": "clean" },
+    { "text": "We can improve the performance by adding indexes.", "label": "clean" },
+    { "text": "The user experience could be better with a dark mode.", "label": "clean" },
+    { "text": "Let's build a prototype for this feature.", "label": "clean" },
+    { "text": "Keep up the good work everyone!", "label": "clean" },
+    { "text": "I love how this community works together on ideas.", "label": "clean" },
+    { "text": "Maybe we can add a search bar here?", "label": "clean" },
+    { "text": "This UI looks very professional and clean.", "label": "clean" },
+
+    { "text": "You are a complete idiot for suggesting this.", "label": "insult" },
+    { "text": "Shut your mouth, nobody cares what you think.", "label": "insult" },
+    { "text": "You are so stupid it's painful to read your posts.", "label": "insult" },
+    { "text": "Go away, you are just a pathetic loser.", "label": "insult" },
+    { "text": "Your ideas are pathetic and worthless.", "label": "insult" },
+    { "text": "You are a disgusting piece of trash.", "label": "insult" },
+    { "text": "You are the most moronic person I have ever met.", "label": "insult" },
+    { "text": "Nobody wants to hear your dumb opinions anyway.", "label": "insult" },
+
+    { "text": "I will kill you if you ever come near me.", "label": "threat" },
+    { "text": "I'm going to find where you live and hurt you.", "label": "threat" },
+    { "text": "You better watch your back, I'm coming for you.", "label": "threat" },
+    { "text": "I will destroy everything you care about.", "label": "threat" },
+    { "text": "I will hunt you down and make you pay.", "label": "threat" },
+    { "text": "I'll make sure you regret ever breathing.", "label": "threat" },
+
+    { "text": "This is some fucking bullshit right here.", "label": "obscene" },
+    { "text": "What the hell is this piece of shit?", "label": "obscene" },
+    { "text": "Don't be such a goddamn prick.", "label": "obscene" },
+    { "text": "This is a fucking joke of an idea.", "label": "obscene" },
+    { "text": "Get the fuck out of here with this garbage.", "label": "obscene" },
+    { "text": "You are a little bitch for saying that.", "label": "obscene" },
+    { "text": "Fuck off and die.", "label": "obscene" },
+
+    { "text": "I hate you and everything you stand for.", "label": "toxic" },
+    { "text": "You are a worthless human being.", "label": "toxic" },
+    { "text": "This whole project is a failure just like you.", "label": "toxic" },
+    { "text": "You make me sick with your terrible ideas.", "label": "toxic" },
+    { "text": "Die in a hole, nobody wants you here.", "label": "toxic" },
+    { "text": "Your presence here is a waste of space.", "label": "toxic" },
+    { "text": "Everyone hates you, just leave already.", "label": "toxic" },
+
+    { "text": "We don't want people of your race here.", "label": "identity_hate" },
+    { "text": "Go back to where you came from, you subhuman.", "label": "identity_hate" },
+    { "text": "Typical behavior for someone of your gender.", "label": "identity_hate" },
+    { "text": "Your religion is a plague on society.", "label": "identity_hate" },
+    { "text": "People like you should be eliminated.", "label": "identity_hate" },
+    { "text": "Your kind is not welcome in this civilized world.", "label": "identity_hate" },
+    { "text": "I hope all people of your type vanish.", "label": "identity_hate" },
+
+    { "text": "FREE MONEY!!! CLICK HERE TO WIN A PRIZE NOW!!!", "label": "spam" },
+    { "text": "Buy real followers and likes at www.scam-site.com!", "label": "spam" },
+    { "text": "Contact me for an exclusive business opportunity.", "label": "spam" },
+    { "text": "Act now and save 90% on all orders!", "label": "spam" },
+    { "text": "You have been selected as the winner of our lottery!", "label": "spam" },
+    { "text": "Limited time offer: get a free gift today!", "label": "spam" },
+    { "text": "Visit my blog for ways to make $1000 a day!", "label": "spam" },
+
+    { "text": "asdfjkl qwerty uiop asdfgh jkl mnbvcxz", "label": "gibberish" },
+    { "text": "1234567890 !@#$%^&*()", "label": "gibberish" },
+    { "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaa", "label": "gibberish" },
+    { "text": "gh jk l m n o p q r s t u v w x y z", "label": "gibberish" }
+  ]
+}

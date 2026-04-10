@@ -1,0 +1,223 @@
+.under-review-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-dark);
+  padding: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.under-review-page::before {
+  content: '';
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(99,102,241,0.12), transparent 70%);
+  top: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.review-card {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-xl);
+  padding: 3rem 2.5rem;
+  width: 100%;
+  max-width: 520px;
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+  position: relative;
+  text-align: center;
+  animation: slideUp 0.5s ease-out;
+}
+
+.review-glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #6366f1, #06b6d4, #f472b6);
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+}
+
+.review-icon {
+  font-size: 3.5rem;
+  margin-bottom: 1.25rem;
+  animation: bounce 2s ease-in-out infinite;
+}
+
+.rejected-icon {
+  animation: none;
+}
+
+.review-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  margin: 0 0 0.5rem 0;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: -0.5px;
+}
+
+.review-title.rejected {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.review-subtitle {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  margin: 0 0 2rem 0;
+  line-height: 1.6;
+}
+
+/* ── Progress Steps ── */
+.review-steps {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  margin: 1.5rem 0;
+  text-align: left;
+  padding: 1.5rem;
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-glass);
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.step-connector {
+  width: 2px;
+  height: 28px;
+  background: var(--border-glass);
+  margin-left: 18px;
+}
+
+.step.done .step-connector {
+  background: var(--gradient-primary);
+}
+
+.step-icon {
+  font-size: 1.4rem;
+  width: 38px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.step-icon.pulse {
+  animation: pulseGlow 2s ease-in-out infinite;
+}
+
+.step-text {
+  display: flex;
+  flex-direction: column;
+  padding-top: 0.2rem;
+}
+
+.step-text strong {
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  margin-bottom: 0.1rem;
+}
+
+.step-text span {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.step.pending .step-text strong,
+.step.pending .step-text span {
+  opacity: 0.5;
+}
+
+/* ── Rejection box ── */
+.rejection-reason-box {
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  margin: 1rem 0 1.5rem;
+  text-align: left;
+}
+
+.rejection-reason-box h4 {
+  color: #f87171;
+  font-size: 0.85rem;
+  margin: 0 0 0.5rem 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.rejection-reason-box p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.review-note {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin: 1rem 0 1.5rem;
+  line-height: 1.6;
+}
+
+.review-action-btn {
+  width: 100%;
+  padding: 0.9rem;
+  background: var(--gradient-primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
+  font-weight: 700;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all var(--transition-smooth);
+  box-shadow: 0 4px 20px rgba(99, 102, 241, 0.3);
+}
+
+.review-action-btn.secondary {
+  background: transparent;
+  border: 1px solid var(--border-glass);
+  color: var(--text-secondary);
+  box-shadow: none;
+}
+
+.review-action-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(99, 102, 241, 0.4);
+}
+
+.review-action-btn.secondary:hover {
+  background: var(--bg-card-hover);
+  color: var(--text-primary);
+  border-color: var(--border-glow);
+  box-shadow: none;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
